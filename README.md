@@ -1,93 +1,33 @@
-# 👋 Hi, I'm Malik Ali Hassan
+# Hi, I'm Malik Ali Hassan
 
-### 🎓 Final-Year Software Engineering Student | Aspiring Full-Stack Software Engineer
+**Final-year Software Engineering student at The University of Lahore | .NET & Full-Stack Developer**
 
-Passionate about building real-world software, solving problems through code, and continuously improving my development skills. I enjoy working on web applications, backend development, and software engineering projects.
+I build web apps with C#, ASP.NET Core and React, and add AI features where they help. I'm open to internships and junior roles in .NET, full-stack or AI development, in Lahore or remote.
 
----
+## Projects
 
-## 🚀 Currently Working On
+| Project | What it is | Built with | Links |
+|---|---|---|---|
+| **SupportDesk AI** | Full-stack support ticket system with roles, JWT login, ticket workflow and live updates | React, ASP.NET Core, EF Core, SQL Server, SignalR | [Code](https://github.com/MALIK-ALI777/supportdesk-ai) |
+| **Nexora AI** | Final-year project (team of 3, in progress): a multi-agent AI platform | React, Flask, LangChain, OpenAI | [Overview](https://github.com/MALIK-ALI777/nexora-ai) |
+| **EventHive AI** | Multi-agent event planner | Python, FastAPI, Groq | [Live](https://hive-ai-nine.vercel.app) · [Code](https://github.com/MALIK-ALI777/hive-Ai) |
+| **Bijli Check** | Electricity bill estimator with a RAG assistant (hackathon, team of 4) | JavaScript, RAG, Groq | [Live](https://bijli-check.vercel.app) · [Code](https://github.com/MALIK-ALI777/bijli-check) |
+| **TalentLens** | Mini applicant tracking system with bias guards | React, Vite, Tailwind CSS | [Code](https://github.com/MALIK-ALI777/talentlens-mini-ats) |
+| **E-Book App** | Native Android reading app (team of 2) | Java, Firebase, SQLite | [Code](https://github.com/MALIK-ALI777/CS02310-EBookApp-W) |
 
-- 🎓 Final Year Project: **Nexora AI – Distributed Intelligent Agent Platform**
-- 💻 Improving my Full-Stack Development skills
-- 🌱 Building professional projects for my GitHub portfolio
-- 📚 Strengthening JavaScript, React, SQL, and .NET fundamentals
+## Experience
 
----
+- **Front End Development Intern**, WebEra Solutions PK (Sep – Oct 2026)
+- **.NET Developer Intern**, Texense (Jul – Aug 2026)
 
-## 🤝 Looking to Collaborate On
+## Tech stack
 
-- Open Source Projects
-- Web Development Projects
-- Software Engineering Projects
-- Beginner-friendly AI Projects
+- **Languages:** C#, Python, JavaScript, SQL, Java, C++
+- **Backend:** ASP.NET Core, Entity Framework Core, FastAPI, JWT authentication, REST APIs
+- **Frontend:** React, HTML5, CSS3, Tailwind CSS
+- **AI:** RAG, Groq LLM API, multi-agent systems, prompt engineering
+- **Databases and tools:** SQL Server, MySQL, SQLite, Firebase, Git, GitHub Actions, Swagger, Postman
 
----
+## Contact
 
-## 🌱 Currently Learning
-
-- Modern JavaScript (ES6+)
-- React.js
-- C# & .NET
-- SQL Server
-- ASP.NET Core
-- Entity Framework Core
-
----
-
-## 💬 Ask Me About
-
-- Python
-- JavaScript
-- HTML & CSS
-- React.js
-- Git & GitHub
-- Object-Oriented Programming
-- Software Engineering Fundamentals
-
----
-
-## 🛠️ Tech Stack
-
-**Languages**
-- Python
-- JavaScript
-- C++
-
-**Frontend**
-- HTML5
-- CSS3
-- React.js
-
-**Database**
-- MySQL
-
-**Tools**
-- Git
-- GitHub
-- VS Code
-- Figma
-
----
-
-## 📌 Featured Projects
-
-- 🤖 Nexora AI (Final Year Project)
-- 🌦️ Python Weather App
-- 🏥 Hospital Management System
-- 🧵 Thread Pool Simulation
-- 🌐 Portfolio Website
-
----
-
-## 🌐 Connect With Me
-
-- 💼 LinkedIn: https://www.linkedin.com/in/malik-ali-hassan777/
-- 💻 GitHub: https://github.com/MALIK-ALI777
-- 📧 Email: hassanmalikali777@gmail.com
-
----
-
-### ⚡ Fun Fact
-
-> I enjoy turning ideas into real software and believe the best way to learn is by building projects.
+[Portfolio](https://malik-ali777.github.io/personal-portfolio/) · [LinkedIn](https://www.linkedin.com/in/malik-ali-hassan777/) · [hassanmalikali777@gmail.com](mailto:hassanmalikali777@gmail.com)
