@@ -8,7 +8,7 @@ I build web apps with C#, ASP.NET Core and React, and add AI features where they
 
 | Project | What it is | Built with | Links |
 |---|---|---|---|
-| **SupportDesk AI** | Full-stack support ticket system with roles, JWT login, ticket workflow and live updates | React, ASP.NET Core, EF Core, SQL Server, SignalR | [Code](https://github.com/MALIK-ALI777/supportdesk-ai) |
+| **SupportDesk AI — Multi-Tenant Support Ticket System** | Roles, JWT login, ticket workflow and live updates | React, ASP.NET Core, EF Core, SQL Server, SignalR | [Code](https://github.com/MALIK-ALI777/supportdesk-ai) |
 | **EventHive AI** | Multi-agent event planner | Python, FastAPI, Groq | [Live](https://hive-ai-nine.vercel.app) · [Code](https://github.com/MALIK-ALI777/hive-Ai) |
 | **Bijli Check** | Electricity bill estimator with a RAG assistant (hackathon, team of 4) | JavaScript, RAG, Groq | [Live](https://bijli-check.vercel.app) · [Code](https://github.com/MALIK-ALI777/bijli-check) |
 | **Nexora AI** | Final-year project (team of 3, in progress): a multi-agent AI platform | React, Flask, LangChain, OpenAI | [Overview](https://github.com/MALIK-ALI777/nexora-ai) |
