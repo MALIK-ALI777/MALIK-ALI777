@@ -30,4 +30,4 @@ I build web apps with C#, ASP.NET Core and React, and add AI features where they
 
 ## Contact
 
-[Portfolio](https://malik-ali777.github.io/personal-portfolio/) · [LinkedIn](https://www.linkedin.com/in/malik-ali-hassan777/) · [hassanmalikali777@gmail.com](mailto:hassanmalikali777@gmail.com)
+[Portfolio](https://malik-ali-hassan.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/malik-ali-hassan777/) · [hassanmalikali777@gmail.com](mailto:hassanmalikali777@gmail.com)
